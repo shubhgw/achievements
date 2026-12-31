@@ -1,4 +1,11 @@
 
-# Here are some of the Achievements of Me !
+# Here are some of the Achievements of Me @shubhgw !
 
-## ✅ Typing speed ( highest ) : 91 wpm
+## SKILLS - SOON
+## GITHUB STREAK & HEATMAP - SOON
+## LEETCODE QS & HEATMAP - SOON
+## MONKEY TYPE HEATMAP & HIGHEST SPEED - SOON
+## LIVE SITES - SOON
+## GOOD CERTIFICATES - SOON IF ANY
+## CONTRIBUTION HISTORY - SOON
+## OPEN-SOURCE - SHOW WORK 
